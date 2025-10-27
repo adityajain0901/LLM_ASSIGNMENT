@@ -6,7 +6,7 @@ import json
 # --- 1. CONFIGURATION ---
 
 # Paste your secret key here
-API_KEY = "AIzaSyBr7uAkPMFXBQKwu-Ho2yzAvwxw_sxgNAw"
+API_KEY = ""
 
 # Define the filenames we will use
 INPUT_TEXT_FILE = "text.txt"      # The "order"
